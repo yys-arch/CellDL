@@ -1,7 +1,8 @@
-# CellDL: understanding cell state continuity through probabilistic transcriptome distributions
+# CellDL: Understanding cell state continuity through probabilistic transcriptome distributions
 
 [![PyPI version](https://img.shields.io/pypi/v/celldl.svg)](https://pypi.org/project/celldl/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.bspc.2026.111927-blue)](https://doi.org/10.1016/j.bspc.2026.111927)
 
 CellDL is a deep probabilistic framework designed to bridge the gap between discrete single-cell measurements and the fundamentally continuous nature of biological development.
 
@@ -134,6 +135,15 @@ The datasets used in our manuscript to benchmark and validate CellDL are publicl
 | **Skin** | Skin | [Collection Link](https://cellxgene.cziscience.com/collections/43d4bb39-21af-4d05-b973-4c1fed7b916c) |
 | **Spleen** | Tabula Sapiens - Spleen | [Collection Link](https://cellxgene.cziscience.com/collections/e5f58829-1a66-40b5-a624-9046778e74f5) |
 | **iPSC-Derived EBs**<br>(Wellington et al. 2024) | Developmental Regulation of Endothelium | [Collection Link](https://cellxgene.cziscience.com/collections/4a2c25af-558a-45fc-bc9a-54ec44a1d63f) |
+
+## 📝 Citation
+
+If you use CellDL in your research, please cite our publication:
+
+Yin, Y., Qi, H., & Hu, H. (2027).
+CellDL: Understanding cell state continuity through probabilistic transcriptome distributions.
+*Biomedical Signal Processing and Control*.
+https://doi.org/10.1016/j.bspc.2026.111927
 
 ## 📧 Contact
 
